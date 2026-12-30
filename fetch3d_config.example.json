@@ -1,0 +1,11 @@
+{
+  "output_path": "C:\\Users\\<user>\\Fetch3D\\Models",
+  "blender_path": "C:\\Program Files\\Blender Foundation\\Blender <version>\\blender.exe",
+  "osgconv_path": "C:\\path\\to\\osgconv.exe",
+  "include_textures": true,
+  "include_animations": true,
+  "include_materials": true,
+  "unscramble_textures": true,
+  "formats": ["blend"],
+  "mcp_enabled": true
+}

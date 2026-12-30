@@ -1,0 +1,19 @@
+{
+  "name": "fabdope",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Fab.com 3D viewer model ripper — public listing API + preview manifest + headless WebGL2 capture to GLB",
+  "type": "module",
+  "bin": {
+    "fabdope": "./src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "rip": "node src/cli.mjs rip",
+    "files": "node src/cli.mjs files",
+    "search": "node src/cli.mjs search",
+    "test": "node --test test/*.test.js"
+  }
+}

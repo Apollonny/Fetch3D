@@ -1,0 +1,10 @@
+﻿{
+  "name": "fetch3d-mview-converter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  }
+}

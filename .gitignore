@@ -1,0 +1,6 @@
+/target/
+**/node_modules/
+Fetch3D.exe
+/osgconv/
+fetch3d_config.json
+/.cargo/

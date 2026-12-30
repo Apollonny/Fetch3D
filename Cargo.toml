@@ -1,0 +1,23 @@
+[package]
+name = "fetch3d"
+version = "1.0.10"
+edition = "2021"
+description = "Local model-hub client: fetch Sketchfab/CGTrader models, unscramble textures, convert through OSG/Blender"
+
+[dependencies]
+eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts", "accesskit", "clipboard"] }
+egui = "0.37"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "=3.5.1", features = ["json", "gzip"] }
+base64 = "0.22"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+regex = "1"
+wry = "0.58"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
