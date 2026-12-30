@@ -17,8 +17,3 @@ cargo build --release
 ```
 
 On Windows, the resource icon build uses `windres` when available on `PATH` and skips the icon when it is not.
-
-## Website
-
-The open-source website source is in [website/](website/README.md) and is deployed at [fetch3d.vercel.app](https://fetch3d.vercel.app).
-
